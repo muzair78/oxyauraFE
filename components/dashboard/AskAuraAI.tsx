@@ -408,7 +408,7 @@ export default function AskAuraAI() {
         <div className="p-4 md:px-8 bg-transparent shrink-0">
           <form
             onSubmit={handleSendMessage}
-            className="max-w-4xl mx-auto flex items-center bg-white rounded-full border border-slate-200 shadow-sm p-1.5 pl-6 pr-2 focus-within:border-teal-500 focus-within:ring-2 focus-within:ring-teal-500/20 transition-all"
+            className="max-w-4xl mx-auto flex items-center bg-white rounded-md border border-slate-200 shadow-sm p-1.5 pl-6 pr-2 focus-within:border-teal-500 focus-within:ring-2 focus-within:ring-teal-500/20 transition-all"
           >
             <input
               type="text"

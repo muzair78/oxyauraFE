@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter, usePathname } from "next/navigation";
 import {
+  Brain,
   BrainCircuit,
   CircleUserRound,
   ClipboardList,
@@ -49,6 +50,11 @@ const navItems = [
     title: "Medical Records",
     href: "/dashboard/MedicalRecords",
     icon: ClipboardList,
+  },
+  {
+    title: "AI Memory",
+    href: "/dashboard/AIMemory",
+    icon: Brain,
   },
   {
     title: "Settings",
@@ -134,7 +140,7 @@ export default function AppSidebar() {
             </SidebarMenuButton>
           </SidebarMenuItem>
           <SidebarMenuItem>
-            <SidebarMenuButton className="hover:cursor-pointer text-sm md:text-md" tooltip="Log out" onClick={handleLogout}>
+            <SidebarMenuButton className="hover:cursor-pointer text-sm md:text-lg" tooltip="Log out" onClick={handleLogout}>
               <LogOut />
               <span>Log out</span>
             </SidebarMenuButton>
